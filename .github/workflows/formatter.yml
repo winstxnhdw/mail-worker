@@ -13,4 +13,4 @@ permissions:
 
 jobs:
   format:
-    uses: winstxnhdw/actions/.github/workflows/format-biome.yml@b1d05bbe75975b88a9515ff925939987a1f24db8 # main
+    uses: winstxnhdw/actions/.github/workflows/format-biome.yml@aacb7e4e7654eca19f5fa7ea84db83c82e59dcb2 # main
