@@ -14,7 +14,7 @@ on:
 
 jobs:
   test:
-    uses: winstxnhdw/actions/.github/workflows/bun.yml@aacb7e4e7654eca19f5fa7ea84db83c82e59dcb2 # main
+    uses: winstxnhdw/actions/.github/workflows/bun.yml@6528fbbbd3a5f4f1fe229b1d2288ce7589c63bb9 # main
     with:
       disable-formatter: true
       disable-test: true
