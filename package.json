@@ -13,10 +13,10 @@
   },
   "devDependencies": {
     "@aws-sdk/types": "3.975.1",
-    "@biomejs/biome": "2.6.9",
+    "@biomejs/biome": "2.6.10",
     "@cloudflare/workers-types": "latest",
     "@types/bun": "latest",
-    "wrangler": "4.170.0"
+    "wrangler": "4.171.0"
   },
   "peerDependencies": {
     "typescript": "latest"
