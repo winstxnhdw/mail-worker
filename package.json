@@ -16,7 +16,7 @@
     "@biomejs/biome": "2.6.11",
     "@cloudflare/workers-types": "latest",
     "@types/bun": "latest",
-    "wrangler": "4.173.1"
+    "wrangler": "4.174.0"
   },
   "peerDependencies": {
     "typescript": "latest"
