@@ -7,7 +7,7 @@
     "test": "bun test --watch"
   },
   "dependencies": {
-    "@aws-sdk/client-sesv2": "^3.1192.0",
+    "@aws-sdk/client-sesv2": "^3.1193.0",
     "tslib": "^2.9.1",
     "zod": "^4.6.7"
   },
@@ -16,7 +16,7 @@
     "@biomejs/biome": "2.6.11",
     "@cloudflare/workers-types": "latest",
     "@types/bun": "latest",
-    "wrangler": "4.175.0"
+    "wrangler": "4.176.0"
   },
   "peerDependencies": {
     "typescript": "latest"
